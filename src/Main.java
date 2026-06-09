@@ -27,7 +27,15 @@ public class Main {
         } catch (IndexOutOfBoundsException ex){
             System.out.println(ex.getMessage());
         }
-
-
-    }
+//        INDEX OF (ritorna l'indice del oggetto) nel caso di oggetti uguali torna il primo.
+        int index = usersList.indexOf(aldo);
+        System.out.println("l'indice di Aldo è: " + index);
+//        CONTAINS
+        if(usersList.contains(giovanni)) {
+            System.out.println("Giovanni è nella lista");
+        } else {
+            System.out.println("Giovanni non è in lista");
+            }
+//        REMOVE
+        usersList.remove(0); // come usare .removefirst
 }
