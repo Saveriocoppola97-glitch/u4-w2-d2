@@ -16,5 +16,18 @@ public class Main {
         usersList.add(0,giacomo);
         System.out.println("La lista adesso ha: " + usersList.size() + " elementi");
         System.out.println(usersList);
+//        FOR
+        for(User user : usersList) {
+            System.out.println(user);
+        }
+//        GET X Estrarre un elemento dalla lista compreso di controllo try-catch
+        try {
+            User fromList = usersList.get(1);
+            System.out.println(fromList);
+        } catch (IndexOutOfBoundsException ex){
+            System.out.println(ex.getMessage());
+        }
+
+
     }
 }
