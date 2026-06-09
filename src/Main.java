@@ -1,0 +1,20 @@
+import entityies.User;
+import java.util.ArrayList;
+
+public class Main {
+    public static void main(String[] args){
+        User aldo = new User("Aldo","Baglio");
+        User giovanni = new User("Giovanni","Storti");
+        User giacomo = new User("Giacomo","Poretti");
+//        CREO UN ARRAYLIST
+        ArrayList<User> usersList = new ArrayList<>();
+//        AGGIUNGO NOMI AL ARRAY
+        System.out.println("La lista ha: " + usersList.size() + " elementi");
+        usersList.add(aldo);
+        usersList.add(giovanni);
+//        SI Può definire la POSIZIONE del INDEX
+        usersList.add(0,giacomo);
+        System.out.println("La lista adesso ha: " + usersList.size() + " elementi");
+        System.out.println(usersList);
+    }
+}
